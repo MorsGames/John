@@ -1,0 +1,16 @@
+name: Build
+
+on:
+  push:
+    branches: [ @BRANCH@ ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ @BRANCH@ ]
+
+permissions:
+  contents: write
+
+jobs:
+  john:
+    name: Build
+    uses: MorsGames/John/.github/workflows/game.yml@master
